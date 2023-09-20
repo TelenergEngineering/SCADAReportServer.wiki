@@ -1,4 +1,4 @@
-## This page is a list of the available API endpoints.
+**This page is a list of the available API endpoints.**
 
 
 ***
